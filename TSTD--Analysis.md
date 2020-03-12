@@ -11,4 +11,4 @@ Here are the E [W] values ​​for different STD correction thresholds (T<sub>S
 250 kbps lambda=1/2
 
 ![](https://lh3.googleusercontent.com/sJyxc73YVCQ3g3nuCLXmP_Qd0ndDwDlc4ywLOdsEDvDN-9Vs1N7xJWxjOECU7spLNwVFDbfs2Q0YypdGS0Wg15gjHpFZRUEj9siDP7TcBMHJDgZ3Ox03URT2L8s1yJLxCOu-et7Skw=w2400)
-250 kbps lambda=1/2
+250 kbps lambda=1/8
